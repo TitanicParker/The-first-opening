@@ -1,5 +1,7 @@
 # The First Fixed Opening — HTML eBook Integration
 
+Part of the [shared reservoir of Fiche Ceathar and its associated works](https://github.com/TitanicParker/fiche-ceathar/blob/main/RESERVOIR.md).
+
 This package converts the unified Markdown scaffold into a polished, source-bound HTML eBook and preserves the Theorem Zero runtime intact.
 
 ## Open
